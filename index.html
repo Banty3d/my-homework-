@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <style>
+      .container{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin: 0;
+        padding: 0;
+        font-family: Arial, Helvetica, sans-serif;
+        cursor: pointer;
+        
+      }
+     .head{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      position: fixed;
+      top: 0;
+      right: 0;
+      left: 0;
+      background-color: lightgray;
+      min-height: 55px;
+     }
+     .head-item1{
+      padding: 5px 20px 5px 20px;
+      background-color: chocolate;
+      color: white;
+      border-radius: 13px;
+      border-style: none;
+      border-width: 2px;
+      margin-right: 10px;
+     }
+     .head-item2{
+      padding: 5px 20px 5px 20px;
+      background-color: rgb(245, 24, 24);
+      color: white;
+      border-radius: 13px;
+      border-style: none;
+      border-width: 2px;
+     }
+
+     .head input{
+      width: 100%;
+      max-width: 400px;
+      padding: 4px 12px;
+      border-radius: 12px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: lightgray;
+      margin-right: 10px;
+     }
+     .head2{
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      height: 130px;
+      width: 1350px;
+      background-color: lightblue;
+      margin-top: 56px;
+      
+     }
+     .back-cover1{
+      width: fit-content;
+      height: 130px;
+      object-fit: cover;
+
+     }
+     .inna-head2{
+      width: 1000px;
+      outline: 1px solid red;
+      
+     }
+     .inna-head2 h5{
+      margin-bottom: 22px;
+      
+     }
+     .head-span{
+      font-size: larger;
+      margin-left: 30px;
+    
+     }
+     
+     .head-card{
+       display: flex;
+      
+     }
+
+     .head-card input{
+      width: 350px;
+      margin-top: 5px;
+      margin-right: 10px;
+      padding: 10px 20px 10px 20px;
+      border-radius: 8px;
+      border-style: none;
+      border-width: 1px;
+     }
+
+     .search-button{
+      height: 30px;
+      width: 30px;
+      padding-right: 10px;
+      margin-top: 7px;
+      width: 55px;
+      border-radius:7px ;
+      border-style: none;
+      border-width: 1px;
+      background-color:  rgb(245, 24, 24);
+     }
+     .search-icon{
+      height: 25px;
+      margin-top: 2px;
+      margin-left: 2px;
+      
+      
+     }
+     .section-1{
+      display: flex;
+      flex-direction: column;
+      background-color: coral;
+      height: 200px;
+      align-items: center;
+      
+     }
+    
+     .section-1-button{
+      padding-top: 20px;
+      outline: 1px solid red;
+      width: 390px;
+      margin-bottom: 10px;
+      
+     }
+     .button-1{
+      margin-bottom: 5px;
+      margin-left: 25px;
+      margin-right: 12px;
+      padding: 8px 11px 8px 11px;
+      border-radius: 8px;
+      border-style: none;
+      box-shadow: 0 8px 25px  rgba(0, 0, 0, 0.08);
+     }
+     .section-items2{
+      justify-content: center;
+      align-items: center;
+      
+      
+     }
+    
+     .section-button{
+      padding: 5px 9px 5px 9px;
+      background-color: rgb(15, 167, 15);
+      color: white;
+      border-radius: 2px;
+      border-style: none;
+      font-size: small;
+      
+     }
+     .sectoin-button2{
+      padding: 4px 6px 4px 6px;
+      background-color: rgb(245, 24, 24) ;
+      color: white;
+      border-radius: 2px;
+      border-style: none;
+      font-size: small;
+
+     }
+     .grid-container2{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      column-gap: 16px;
+      row-gap: 40px;
+      margin-bottom: 30px;
+      border: 2px;
+      width: 250px;
+     }
+     .grid-container{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr 1fr;
+      column-gap: 16px;
+      row-gap: 40px;
+      margin-bottom: 30px;
+      border: 2px;
+      width: 250px;
+     }
+     .grid-item{
+      border-radius: 10px;
+      border-color: black;
+      border: 2px;
+      width: 250px;
+      
+     }
+     .grid-item1-card{
+      display: grid;
+      grid-template-columns: 1fr;
+      width: auto;
+      margin-left: 10px;
+      border-radius: 10px;
+      border: 2px;
+      border-color: black;
+      background-color: blue;
+      overflow: hidden;
+      
+      
+     }
+     .grid-item2{
+      background-color: lightpink;
+      border-radius: 6px;
+      width: 250px;
+     }
+     .grid-item3{
+      background-color: lightblue;
+      border-radius: 6px;
+      border-width:2px ;
+      width: 250px;
+     }
+     .grid-item4{
+      background-color: lightpink;
+      border-radius: 6px;
+      border-width:2px ;
+      width: 250px;
+     }
+     .last-div{
+      display: flex;
+      align-items: center;
+      background-color: lightpink;
+      background-size:cover;
+      width: 1150px;
+      height: 100px;
+     }
+     .lastdiv-img{
+      width: 1150px;
+      height: 100px;
+      display: flex;
+      align-items:center;
+     }
+     .post-button{
+      margin-right: 40px;
+      height: 40px;
+      width: 89px;
+      border-radius: 39px;
+      border-style: none;
+      background-color: rgb(245, 24, 24);
+     }
+     .last-item{
+      font-size: 25px;
+      font-weight: 500;
+      margin-left:40px ;
+      
+     }
+     .last-div span{
+      font-size: 15px;
+      width: 1150px;
+     }
+     .grid-picture{
+      width:100%;
+      height: 150px;
+      object-fit: cover;
+      display: block;
+      
+     }
+   
+    </style>
+    <title>figma</title>
+  </head>
+
+  <body class="container">
+     <header>
+       <div class="head">
+        <input type="text" placeholder="find your deal">
+        <button class="head-item1">
+          Login
+        </button>
+        <button class="head-item2">Post an ad</button>
+       </div>
+
+
+       <div class="head2">
+        
+        <div class="inna-head2">
+         <h5>Here is<br>
+          <span class="head-span">
+            Your biggest find</span>
+        </h5>
+        </div>
+        <div class="head-card">
+         <input type="text" 
+          placeholder="Search House, Plots, Vehicles">
+         <button class="search-button">
+         <img class="search-icon" 
+         src="icon.css/search.svg">
+          </button>
+        </div>
+       </div>
+     </header>
+
+     <main class="middle-section">
+
+      <div class="section-1">
+        <h1>Search by Category</h1>
+        <p>
+          Using our well categorized collection,
+           go straight to what you want
+        </p>
+        <div class="section-1-button">
+           <button class="button-1">
+             Properties
+          </button>
+          <button class="button-1">
+            Electronics
+          </button>
+          <button class="button-1">
+            Vehicles
+          </button>
+        </div>
+      </div>
+
+      <div class="section-items2">
+        <img class="back-cover" src="channel-pictures/Rectangle 10.png">
+        <div class="items">
+          <p>Featured<br><span>2 in 1
+           House in house</span></p>
+           <button class="section-button">
+            Residential house
+           </button>
+           <button class="sectoin-button2">
+            For Sale
+           </button>
+        </div>
+      </div>
+
+      <h1>Properties</h1>
+      <div class="grid-container">
+        <div class="grid-item">
+        <div class="grid-item1-card">
+           <img class="grid-picture" src="channel-pictures/Rectangle 13.png">
+          <p>2 in 1 for sale
+          </p>
+          <p>
+            Bugesra,Eastern Province
+          </p>
+        </div>
+       </div>
+       <div class="grid-item2">Box 2</div>
+       <div class="grid-item3">Box 3</div>
+       <div class="grid-item4">Box 4</div>
+      </div>
+
+      <div class="grid-container2">
+       <div class="grid-item1">Box 1</div>
+       <div class="grid-item2">Box 2</div>
+       <div class="grid-item3">Box 3</div>
+       <div class="grid-item4">Box 4</div>
+      </div>
+
+      <div class="last-div">
+        <div class="lastdiv-img">
+          <img class="back-cover-div" src="channel-pictures/Rectangle 10.png">
+          <p class="last-item">Post an ad <br>
+          <span>Attract the right deals
+          </span></p>
+          <button class="post-button">Post ad</button>
+        </div>
+      </div>
+     </main>
+  </body>
+</html>
