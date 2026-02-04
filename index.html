@@ -7,7 +7,10 @@
         flex-direction: column;
         justify-content: center;
         align-items: center;
-        margin: 0;
+        margin-bottom: 30px;
+        margin-top: 0;
+        margin-left: 0;
+        margin-right: 0;
         padding: 0;
         font-family: Arial, Helvetica, sans-serif;
         cursor: pointer;
@@ -15,14 +18,31 @@
       }
      .head{
       display: flex;
-      justify-content: center;
+      justify-content: space-between;
       align-items: center;
       position: fixed;
       top: 0;
       right: 0;
       left: 0;
       background-color: lightgray;
-      min-height: 55px;
+      min-height: 57px;
+      z-index: 1000px;
+      width: 100%;
+     }
+     .head-center{
+      display: flex;
+      align-items: center;
+      flex: 1;
+      margin-left: 90px;
+      margin-right: 35px;
+      max-width: 500px;
+     
+     }
+     .head-right{
+      display: flex;
+      align-items: center;
+      width: 320px;
+      
      }
      .head-item1{
       padding: 5px 20px 5px 20px;
@@ -41,8 +61,7 @@
       border-style: none;
       border-width: 2px;
      }
-
-     .head input{
+     .head-center input{
       width: 100%;
       max-width: 400px;
       padding: 4px 12px;
@@ -52,6 +71,7 @@
       border-color: lightgray;
       margin-right: 10px;
      }
+  
      .head2{
       display: flex;
       flex-direction: column;
@@ -60,14 +80,10 @@
       width: 1350px;
       background-color: lightblue;
       margin-top: 56px;
+      background-image: url(channel-pictures/Rectangle\ 4.png);
       
      }
-     .back-cover1{
-      width: fit-content;
-      height: 130px;
-      object-fit: cover;
-
-     }
+    
      .inna-head2{
       width: 1000px;
       outline: 1px solid red;
@@ -119,10 +135,9 @@
      .section-1{
       display: flex;
       flex-direction: column;
-      background-color: coral;
+      background-color: #fadfa0;
       height: 200px;
       align-items: center;
-      
      }
     
      .section-1-button{
@@ -144,8 +159,15 @@
      .section-items2{
       justify-content: center;
       align-items: center;
-      
-      
+      background-image: url(channel-pictures/Rectangle\ 10.png);
+      background-size: cover;
+      border-radius: 8px;
+      border-bottom: 6px;
+      height: 100px;
+     }
+     .items{
+      margin-left: 30px;
+      margin-top: 10px;
      }
     
      .section-button{
@@ -166,76 +188,42 @@
       font-size: small;
 
      }
+   
      .grid-container2{
       display: grid;
-      grid-template-columns: 1fr 1fr 1fr 1fr;
+      grid-template-columns: 294px 294px 294px 294px;
       column-gap: 16px;
       row-gap: 40px;
       margin-bottom: 30px;
-      border: 2px;
-      width: 250px;
-     }
-     .grid-container{
-      display: grid;
-      grid-template-columns: 1fr 1fr 1fr 1fr;
-      column-gap: 16px;
-      row-gap: 40px;
-      margin-bottom: 30px;
-      border: 2px;
-      width: 250px;
-     }
-     .grid-item{
-      border-radius: 10px;
-      border-color: black;
-      border: 2px;
-      width: 250px;
+      gap: 40px;
       
      }
-     .grid-item1-card{
-      display: grid;
-      grid-template-columns: 1fr;
-      width: auto;
-      margin-left: 10px;
-      border-radius: 10px;
-      border: 2px;
-      border-color: black;
-      background-color: blue;
-      overflow: hidden;
-      
-      
-     }
-     .grid-item2{
-      background-color: lightpink;
-      border-radius: 6px;
-      width: 250px;
-     }
-     .grid-item3{
-      background-color: lightblue;
-      border-radius: 6px;
-      border-width:2px ;
-      width: 250px;
-     }
-     .grid-item4{
-      background-color: lightpink;
-      border-radius: 6px;
-      border-width:2px ;
-      width: 250px;
-     }
+    
      .last-div{
       display: flex;
+      justify-content: space-between;
       align-items: center;
-      background-color: lightpink;
+      background-image: url(channel-pictures/Rectangle\ 10.png);
       background-size:cover;
-      width: 1150px;
-      height: 100px;
+      width: auto;
+      height: 150px;
+      border-radius: 8px;
+      margin-bottom: 30px;
+      
      }
      .lastdiv-img{
-      width: 1150px;
-      height: 100px;
       display: flex;
-      align-items:center;
+      width:1223px;
+      align-items: center;
+     }
+     .lastdiv-right{
+      display: flex;
+      align-items: center;
+      max-width: 360px;
      }
      .post-button{
+     
+     
       margin-right: 40px;
       height: 40px;
       width: 89px;
@@ -253,31 +241,224 @@
       font-size: 15px;
       width: 1150px;
      }
-     .grid-picture{
-      width:100%;
-      height: 150px;
-      object-fit: cover;
-      display: block;
+  
+    .grid-container2 div{
+      border-radius: 17px;
+      border-color: rgb(196, 182, 182);
+      border-width: 1px;
+      border-style: solid;
+      padding-bottom: 20px;
+      
+    }
+     .grid-container2 p{
+      padding-left: 20px;
+
+     }
+     @media (max-width) {
+      .container {
+        align-items: stretch;
+      }
+     }
+     @media (max-width: 768px) {
+      .head2,
+      .inna-head2,
+      .last-div,
+      .lastdiv-img {
+        width: 100%;
+        max-width: 100%;
+      }
+     }
+     .grid-container3{
+      display: grid;
+      grid-template-columns:300px 2fr;
+      align-items: start;
+      grid-template-columns: lift  right;
+      gap: 90px;
+
+     }
+     .right{
+      display: grid;
+      grid-template-columns: 294px 294px;
+      gap: 40px;
+      margin-left: 200px;
       
      }
-   
+     .right div{
+      border-radius: 17px;
+      border-color: rgb(196, 182, 182);
+      border-width: 1px;
+      border-style: solid;
+      
+      }
+      .right p{
+      padding-left: 20px;
+
+     }
+      .lift {
+      height: 590px;
+      border-radius: 17px;
+      border-color: rgb(196, 182, 182);
+      border-width: 1px;
+      border-style: solid;
+      padding-bottom: 20px;
+      padding-left: 20px;
+    }
+    .lift input{
+      width: 250px;
+      height: 27px;
+      border-radius: 6px;
+      border-color: #CE782A;
+      border-style: solid;
+
+    }
+    .lift-paragraph{
+      color: #CE782A;
+      font-size: 27px;
+      margin-bottom: 15px;
+    }
+    .picture{
+      background-image: url(channel-pictures/Hero\ card\ Big.png);
+      background-size: cover;
+      border-radius: 12px;
+    }
+    .buttondiv{
+      display: flex;
+      justify-content: flex-end;
+      align-items: center;
+      margin-top: 50px;
+      margin-bottom: 50px;
+    }
+    .buttondiv button{
+      height: 30px;
+      width: 150px;
+      margin-left: 200px;
+      padding: 20px 30px 35px 20px;
+      border-radius: 12px;
+      border-width: 1px;
+      border-style: solid;
+      border-color: rgb(177, 174, 174);
+      background-color: white;
+      color: rgb(124, 118, 118);
+    }
+    .footer{
+      margin-top: 40px;
+    }
+    .last-button{
+      width: 90px;
+      padding: 5px 10px 5px 10px;
+      background-color: white;
+      color: rgb(141, 133, 133);
+      border-width: 1px;
+      border-radius: 6px;
+      border-color: #CE782A;
+      border-style: solid;
+    }
+    .last-button2{
+      width: 90px;
+      padding: 5px 10px 5px 10px;
+      background-color:#E25425;
+      color: white;
+      border-width: 1px;
+      border-radius: 6px;
+      border-color: #CE782A;
+      border-style: solid;
+    }
+     .help{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      width: 1800px;
+      height: 60px;
+      background-color: rgb(245, 24, 24);
+      color: white;
+      margin-top: 50px;
+     }
+     .help-div{
+      background-color: rgba(255, 255, 255, 0.212);
+      width: 340px;
+      height: 40px;
+      padding-left: 20px;
+      border-radius: 6px;
+      border-style: none;
+     }
+     .Categorydiv{
+      display: flex;
+     justify-content: space-between;
+     width: 1000px;
+      
+     }
+     .column3{
+      display: flex;
+      flex-direction: column;
+      margin-top: 15px;
+      gap: 5px;
+     }
+     .row1{
+      padding: 5px 20px 5px 20px;
+      background-color: chocolate;
+      color: white;
+      border-radius: 13px;
+      border-style: none;
+      border-width: 2px;
+      margin-right: 10px;
+      margin-bottom: 5px;
+     }
+     .row2{
+       padding: 5px 20px 5px 20px;
+      background-color: rgb(245, 24, 24);
+      color: white;
+      border-radius: 13px;
+      border-style: none;
+      border-width: 2px;
+    }
+    .logo{
+      display: flex;
+      position: relative;
+    }
+    .logo1{
+      height: 40px;
+      position: absolute;
+      top: 30px;
+    }
+    .head-left{
+      display: flex;
+      align-items: center;
+      width: 360px;
+    }
+    .logo2{
+      position: absolute;
+      height: 30px;
+      left: 150px;
+      bottom: 13px;
+      
+    }
     </style>
     <title>figma</title>
+    <meta name="viewport"
+     content="width=device-width,initial-scale=1.0">
   </head>
 
   <body class="container">
      <header>
        <div class="head">
-        <input type="text" placeholder="find your deal">
-        <button class="head-item1">
-          Login
-        </button>
-        <button class="head-item2">Post an ad</button>
+         <div class="head-left">
+         <img class="logo2" src="channel-pictures/Layer_1.png">
+         </div>
+         <div class="head-center">
+          <input type="text" placeholder="find your deal">
+         </div>
+         <div class="head-right">
+           <button class="head-item1">
+           Login
+           </button>
+           <button class="head-item2">
+            Post an ad
+          </button>
+         </div>
        </div>
 
 
        <div class="head2">
-        
         <div class="inna-head2">
          <h5>Here is<br>
           <span class="head-span">
@@ -317,7 +498,6 @@
       </div>
 
       <div class="section-items2">
-        <img class="back-cover" src="channel-pictures/Rectangle 10.png">
         <div class="items">
           <p>Featured<br><span>2 in 1
            House in house</span></p>
@@ -331,38 +511,278 @@
       </div>
 
       <h1>Properties</h1>
-      <div class="grid-container">
-        <div class="grid-item">
-        <div class="grid-item1-card">
-           <img class="grid-picture" src="channel-pictures/Rectangle 13.png">
-          <p>2 in 1 for sale
-          </p>
-          <p>
-            Bugesra,Eastern Province
-          </p>
+      <div class="grid-container2">
+        <div class="grid-item1">
+          <img src="channel-pictures/Rectangle 13.png">
+          <p>2 in 1 House for Sale</p>
+          <p>Bugesera,Eastern Province</p>
         </div>
-       </div>
-       <div class="grid-item2">Box 2</div>
-       <div class="grid-item3">Box 3</div>
-       <div class="grid-item4">Box 4</div>
+        <div class="grid-item2"> <img src="channel-pictures/Rectangle 13.png">
+          <p>2 in 1 House for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        <div class="grid-item3">
+           <img src="channel-pictures/Rectangle 13.png">
+          <p>2 in 1 House for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        <div class="grid-item4">
+           <img src="channel-pictures/Rectangle 13.png">
+          <p>2 in 1 House for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
       </div>
 
       <div class="grid-container2">
-       <div class="grid-item1">Box 1</div>
-       <div class="grid-item2">Box 2</div>
-       <div class="grid-item3">Box 3</div>
-       <div class="grid-item4">Box 4</div>
+       <div class="grid-item1"> 
+         <img src="channel-pictures/Rectangle 13.png">
+          <p>2 in 1 House for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        <div class="grid-item2">
+           <img src="channel-pictures/Rectangle 13.png">
+          <p>2 in 1 House for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        <div class="grid-item3">
+           <img src="channel-pictures/Rectangle 13.png">
+          <p>2 in 1 House for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        <div class="grid-item4">
+           <img src="channel-pictures/Rectangle 13.png">
+          <p>2 in 1 House for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
       </div>
 
       <div class="last-div">
         <div class="lastdiv-img">
-          <img class="back-cover-div" src="channel-pictures/Rectangle 10.png">
           <p class="last-item">Post an ad <br>
           <span>Attract the right deals
           </span></p>
-          <button class="post-button">Post ad</button>
+        </div>
+        <div class="lastdiv-right">
+           <button class="post-button">Post ad</button>
         </div>
       </div>
+
+      <h1>Vehicles for Rent</h1>
+      <div class="grid-container2">
+        <div class="grid-item1">
+          <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        <div class="grid-item2">
+           <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        <div class="grid-item3">
+           <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        <div class="grid-item4">
+           <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+      </div>
+      
+      <div class="picture">
+        <img src="channel-pictures/Hero card Big.png">
+      </div>
+      <div class="buttondiv">
+        <button>Cars</button>
+        <button>Trucks</button>
+        <button>Moto Cycles</button>
+      </div>
+
+      <div class="grid-container3">
+        <div class="lift">
+          <p class="lift-paragraph">
+            Narrow your Search
+          </p>
+          <h5>
+            Build
+          </h5>
+          <input type="search" placeholder="">
+
+          <h5>
+            Brand
+          </h5>
+          <input type="search" placeholder="">
+          <h5>
+            Model
+          </h5>
+          <input type="search" placeholder="">
+          <h5>
+            Make Year
+          </h5>
+          <input type="search" placeholder="">
+          <h5>
+            Mileage
+          </h5>
+          <input type="search" placeholder="">
+          <h5>
+            Price range
+          </h5>
+          <input type="range">
+        </div>
+        <div class="right">
+          <div>
+            <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+          <div>
+            <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+          <div>
+            <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+          <div>
+            <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        <div>
+          <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+
+        <div>
+          <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+          
+        <div>
+          <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+
+        <div>
+          <img src="channel-pictures/Rectangle 13 (1).png">
+          <p>Cars for Sale</p>
+          <p>Bugesera,Eastern Province</p>
+        </div>
+        </div>
+      </div>
+       <div class="footer">
+          <img src="channel-pictures/Hero card Big2.png">
+        </div>
+
+        <div class="buttondiv">
+          <button>Commercial Properties</button>
+          <button>Residential Properties</button>
+          <button>Land</button>
+        </div>
+        <div class="grid-container3">
+          <div class="lift">
+            <p class="lift-paragraph">
+              Narrow your Search
+            </p>
+            <button class="last-button">
+              For Sale
+            </button>
+            <button class="last-button2">
+              For rent
+            </button>
+            <h5>Structure</h5>
+            <input type="search" placeholder="text">
+            <h5>Level/Storey</h5>
+            <input type="search" placeholder="text">
+            <h5>Number of rooms</h5>
+            <input type="search" placeholder="text">
+            <h5>Location</h5>
+            <input type="search" placeholder="text">
+            <h5>Price range</h5>
+            <input type="range">
+          </div>
+          <div class="right">
+           <div>
+            <img src="channel-pictures/Rectangle 13.png">
+            <p>2 in 1 House for Sale</p>
+            <p>Bugesera,Eastern Province</p>
+          </div>
+
+          <div>
+           <img src="channel-pictures/Rectangle 13.png">
+           <p>2 in 1 House for Sale</p>
+           <p>Bugesera,Eastern Province</p>
+          </div>
+          <div>
+            <img src="channel-pictures/Rectangle 13.png">
+           <p>2 in 1 House for Sale</p>
+           <p>Bugesera,Eastern Province</p>
+          </div>
+
+          <div>
+            <img src="channel-pictures/Rectangle 13.png">
+           <p>2 in 1 House for Sale</p>
+           <p>Bugesera,Eastern Province</p>
+          </div>
+          <div>
+            <img src="channel-pictures/Rectangle 13.png">
+            <p>2 in 1 House for Sale</p>
+           <p>Bugesera,Eastern Province</p>
+          </div>
+          <div>
+           <img src="channel-pictures/Rectangle 13.png">
+           <p>2 in 1 House for Sale</p>
+           <p>Bugesera,Eastern Province</p> 
+          </div>
+          <div>
+            <img src="channel-pictures/Rectangle 13.png">
+           <p>2 in 1 House for Sale</p>
+           <p>Bugesera,Eastern Province</p>
+          </div>
+          <div>
+            <img src="channel-pictures/Rectangle 13.png">
+           <p>2 in 1 House for Sale</p>
+           <p>Bugesera,Eastern Province</p>
+          </div>
+        </div>
+      </div>
+
+      
      </main>
+     <div class="help">
+        <div class="help-div">
+          <p>Need help looking?<span>try our advanced search</span></p>
+        </div>
+      </div>
+
+      <div class="Categorydiv">
+        <div class="logo">
+         <img class="logo1" src="channel-pictures/Layer_1.png">
+        </div>
+       <div class="column">
+        <p>Category</p>
+        <h5>Properties</h5>
+        <h5>Category1</h5>
+        <h5>Category2</h5>
+        <h5>Category3</h5>
+        <h5>Category4</h5>
+       </div>
+       <div class="column2">
+        <p>Quick</p>
+        <h5>About us</h5>
+        <h5>Talk to us</h5>
+       </div>
+       <div class="column3">
+         <button class="row1">Post ad</button>
+         <button class="row2">Login</button>
+       </div>
+      </div>
   </body>
 </html>
